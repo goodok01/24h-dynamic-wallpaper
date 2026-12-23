@@ -1,0 +1,13 @@
+interface:
+  display_name: 24 小时动态壁纸
+  short_description: 从想法或照片开始，先看一张样图，再制作适配电脑和手机的全天壁纸
+  default_prompt: 用 $24h-dynamic-wallpaper 带我做一套动态壁纸。一次问一个问题，先给我看一张，满意后再选轮换频率。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
